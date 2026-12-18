@@ -1,0 +1,5 @@
+transaction_id,vendor,category,amount,invoice_number,transaction_date,payment_reference,approval_status,audit_status,risk_score,combined_risk_score,risk_category
+T001,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,Possible Duplicate,50,50,Medium Risk
+T003,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,Possible Duplicate,50,50,Medium Risk
+T004,Global Tech,Equipment,45000,INV004,2026-11-04,PAY004,Pending,High Value,30,50,Medium Risk
+T004,Global Tech,Equipment,45000,INV004,2026-11-04,PAY004,Pending,Pending Approval,20,50,Medium Risk

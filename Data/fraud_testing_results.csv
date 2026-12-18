@@ -1,0 +1,11 @@
+transaction_id,vendor,category,amount,invoice_number,transaction_date,payment_reference,approval_status,duplicate_invoice,duplicate_payment_reference,high_amount,missing_invoice,invalid_date,potential_alert
+T001,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,True,True,False,False,False,True
+T002,XYZ Services,Consulting,15000,INV002,2026-11-02,PAY002,Approved,False,False,False,False,False,False
+T003,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,True,True,False,False,False,True
+T004,Global Tech,Equipment,45000,INV004,2026-11-04,PAY004,Pending,False,False,True,False,False,True
+T005,Star Enterprises,Travel,8000,INV005,2026-11-05,PAY005,Approved,False,False,False,False,False,False
+TEST001,ABC Traders,,5000,INV001,2026-11-01,PAY001,Approved,True,True,False,False,False,True
+TEST002,Unknown Company,,12000,INV100,2026-11-06,PAY100,Approved,False,False,False,False,False,False
+TEST003,Global Tech,,75000,INV101,2026-11-07,PAY101,Approved,False,False,True,False,False,True
+TEST004,XYZ Services,,8000,,2026-11-08,PAY102,Approved,False,False,False,True,False,True
+TEST005,Star Enterprises,,9000,INV103,invalid-date,PAY103,Approved,False,False,False,False,True,True

@@ -1,0 +1,5 @@
+vendor_id,vendor_name,bank_account,tax_id,status
+V001,ABC Traders,1234567890,29ABCDE1234F1Z5,Verified
+V002,XYZ Services,2345678901,29FGHIJ5678K1Z2,Verified
+V003,Global Tech,3456789012,29LMNOP9012Q1Z3,Verified
+V004,Star Enterprises,4567890123,29RSTUV3456W1Z4,Verified

@@ -1,0 +1,6 @@
+transaction_id,duplicate_payment_flag,high_amount_flag,duplicate_invoice_flag,invalid_date_flag,verification_status,duplicate_payment_score,high_value_score,duplicate_invoice_score,invalid_date_score,unknown_vendor_score,fraud_risk_score,risk_category
+T001,True,False,True,False,Verified Vendor,40,0,25,0,0,65,Medium Risk
+T002,False,False,False,False,Verified Vendor,0,0,0,0,0,0,Low Risk
+T003,True,False,True,False,Verified Vendor,40,0,25,0,0,65,Medium Risk
+T004,False,True,False,False,Verified Vendor,0,25,0,0,0,25,Low Risk
+T005,False,False,False,False,Verified Vendor,0,0,0,0,0,0,Low Risk

@@ -1,0 +1,6 @@
+transaction_id,fraud_risk_score,risk_category,duplicate_payment_flag,high_amount_flag,duplicate_invoice_flag,missing_invoice_flag,invalid_date_flag,verification_status,audit_insight
+T001,65,Medium Risk,True,False,True,False,False,Verified Vendor,Potential duplicate payment detected; Duplicate invoice number detected
+T002,0,Low Risk,False,False,False,False,False,Verified Vendor,No configured audit indicators detected
+T003,65,Medium Risk,True,False,True,False,False,Verified Vendor,Potential duplicate payment detected; Duplicate invoice number detected
+T004,25,Low Risk,False,True,False,False,False,Verified Vendor,Invoice amount exceeds the configured threshold
+T005,0,Low Risk,False,False,False,False,False,Verified Vendor,No configured audit indicators detected

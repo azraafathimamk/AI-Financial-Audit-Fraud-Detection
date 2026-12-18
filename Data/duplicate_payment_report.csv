@@ -1,0 +1,6 @@
+transaction_id,vendor,category,amount,invoice_number,transaction_date,payment_reference,approval_status,duplicate_invoice,duplicate_payment_reference,repeated_vendor_amount,duplicate_payment_flag,audit_alert
+T001,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,True,True,True,True,Potential Duplicate Payment
+T002,XYZ Services,Consulting,15000,INV002,2026-11-02,PAY002,Approved,False,False,False,False,No Duplicate Indicator
+T003,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,True,True,True,True,Potential Duplicate Payment
+T004,Global Tech,Equipment,45000,INV004,2026-11-04,PAY004,Pending,False,False,False,False,No Duplicate Indicator
+T005,Star Enterprises,Travel,8000,INV005,2026-11-05,PAY005,Approved,False,False,False,False,No Duplicate Indicator

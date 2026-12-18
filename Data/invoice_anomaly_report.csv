@@ -1,0 +1,6 @@
+transaction_id,vendor,category,amount,invoice_number,transaction_date,payment_reference,approval_status,high_amount_flag,duplicate_invoice_flag,missing_invoice_flag,invalid_date_flag,anomaly_flag,anomaly_status
+T001,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,False,True,False,False,True,Potential Invoice Anomaly
+T002,XYZ Services,Consulting,15000,INV002,2026-11-02,PAY002,Approved,False,False,False,False,False,No Anomaly Detected
+T003,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,False,True,False,False,True,Potential Invoice Anomaly
+T004,Global Tech,Equipment,45000,INV004,2026-11-04,PAY004,Pending,True,False,False,False,True,Potential Invoice Anomaly
+T005,Star Enterprises,Travel,8000,INV005,2026-11-05,PAY005,Approved,False,False,False,False,False,No Anomaly Detected

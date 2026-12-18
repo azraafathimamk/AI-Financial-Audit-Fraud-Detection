@@ -1,0 +1,6 @@
+transaction_id,vendor,category,amount,invoice_number,transaction_date,payment_reference,approval_status,vendor_id,vendor_name,bank_account,tax_id,status,verification_status,name_match
+T001,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,V001,ABC Traders,1234567890,29ABCDE1234F1Z5,Verified,Verified Vendor,True
+T002,XYZ Services,Consulting,15000,INV002,2026-11-02,PAY002,Approved,V002,XYZ Services,2345678901,29FGHIJ5678K1Z2,Verified,Verified Vendor,True
+T003,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved,V001,ABC Traders,1234567890,29ABCDE1234F1Z5,Verified,Verified Vendor,True
+T004,Global Tech,Equipment,45000,INV004,2026-11-04,PAY004,Pending,V003,Global Tech,3456789012,29LMNOP9012Q1Z3,Verified,Verified Vendor,True
+T005,Star Enterprises,Travel,8000,INV005,2026-11-05,PAY005,Approved,V004,Star Enterprises,4567890123,29RSTUV3456W1Z4,Verified,Verified Vendor,True

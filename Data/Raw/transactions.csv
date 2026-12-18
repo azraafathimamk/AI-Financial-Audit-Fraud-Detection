@@ -1,0 +1,6 @@
+transaction_id,vendor,category,amount,invoice_number,transaction_date,payment_reference,approval_status
+T001,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved
+T002,XYZ Services,Consulting,15000,INV002,2026-11-02,PAY002,Approved
+T003,ABC Traders,Office Supplies,5000,INV001,2026-11-01,PAY001,Approved
+T004,Global Tech,Equipment,45000,INV004,2026-11-04,PAY004,Pending
+T005,Star Enterprises,Travel,8000,INV005,2026-11-05,PAY005,Approved
